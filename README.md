@@ -13,16 +13,10 @@
 
 <br/><br/>
 
-<p align="justify">
-  <b>Ahmad Arif Nuhuda</b> is a Software Engineer passionate about designing and developing practical software solutions that address real-world problems.
-  <br><br>
-  Experienced in full-stack development, with a strong focus on <b>TypeScript, JavaScript, Next.js, React, Node.js, and PostgreSQL</b>, building scalable web applications, backend services, and SaaS platforms.
-  <br><br>
-  Also experienced in <b>Android development with Kotlin</b>, database design, API integration, and cloud-based technologies, with growing interests in system architecture, automation, and Artificial Intelligence.
-  <br><br>
-  Focused on writing clean, maintainable code, developing efficient systems, exploring emerging technologies, and continuously improving software engineering skills.
-  <br><br>
-  Driven by curiosity, problem-solving, and the ambition to transform ideas into reliable, impactful, and meaningful digital products.
+<p align="center">
+  <b>Ahmad Arif Nuhuda</b> is a Software Engineer focused on building web applications and full-stack solutions.<br>
+  Experienced in developing applications using <b>TypeScript, Next.js, React, Node.js, and PostgreSQL</b>, with an interest in scalable systems and cloud technologies.<br>
+  Passionate about solving real-world problems through clean code, practical solutions, and continuous learning.
 </p>
 
 </div>
