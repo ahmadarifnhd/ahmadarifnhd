@@ -6,7 +6,7 @@
 <br/>
 
 <!-- ==================== BADGES ==================== -->
-<a href="https://portfolio-ahmadarifnhd.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://ahmadarifnhd-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/ahmadarifnhd"><img src="https://img.shields.io/badge/GitHub-ahmadarifnhd-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.google.com/maps/place/Kediri,+East+Java,+Indonesia"><img src="https://img.shields.io/badge/Location-Kediri%2C%20Indonesia-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" /></a>
 <!-- Opsional: aktifkan jika ingin menampilkan status mencari pekerjaan
@@ -249,7 +249,7 @@
 - **Role**: Software Engineer.
 - **Tech Stack**: Next.js, PostgreSQL, Prisma, AWS Lambda, AWS Cognito, AWS Amplify, Midtrans, Redis.
 - **Focus**: Application development, authentication, database integration, payment integration, and backend services.
-- **Portfolio**: [View Portfolio](https://portfolio-ahmadarifnhd.vercel.app/).
+- **Portfolio**: [View Portfolio](https://ahmadarifnhd-portfolio.vercel.app/).
 
 ### 🌱 [StuntDec · Stunting Screening Expert System](https://stuntdec.vercel.app/)
 
@@ -355,7 +355,7 @@ I'm open to collaborating on **web applications**, **embedded / IoT projects**, 
 <!-- ==================== CONTACT ==================== -->
 ## 📬 Contact & Connect
 
-- 🌐 **Portfolio**: [portfolio-ahmadarifnhd.vercel.app](https://portfolio-ahmadarifnhd.vercel.app/)
+- 🌐 **Portfolio**: [portfolio-ahmadarifnhd.vercel.app](https://ahmadarifnhd-portfolio.vercel.app/)
 - 🐙 **GitHub**: [@ahmadarifnhd](https://github.com/ahmadarifnhd)
 
 <br/>
