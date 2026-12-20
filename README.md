@@ -1,23 +1,21 @@
+
 <div align="center">
 
-<!-- ==================== HEADER ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a59d9a,50:daab7e,100:cfb494&height=220&section=header&text=Ahmad%20Arif%20Nuhuda&fontSize=42&fontAlignY=35&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Embedded%20Systems%20%E2%80%A2%20Game%20Development%20%E2%80%A2%20Full%20Stack&descSize=16&descAlignY=62&fontColor=ffffff" width="100%" alt="Ahmad Arif Nuhuda Header" />
+<!-- ==================== ANIMATED WAVING HEADER ==================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a59d9a,50:daab7e,100:cfb494&height=220&section=header&text=Ahmad%20Arif%20Nuhuda&fontSize=42&fontAlignY=35&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20Web%20Applications&descSize=17&descAlignY=62&fontColor=ffffff" width="100%" alt="Ahmad Arif Nuhuda Header" />
 
 <br/>
 
-<!-- ==================== BADGES ==================== -->
-<a href="https://ahmadarifnhd-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<!-- ==================== QUICK BADGES ==================== -->
+<a href="https://ahmadarifnhd-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/ahmadarifnhd"><img src="https://img.shields.io/badge/GitHub-ahmadarifnhd-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.google.com/maps/place/Kediri,+East+Java,+Indonesia"><img src="https://img.shields.io/badge/Location-Kediri%2C%20Indonesia-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" /></a>
-<!-- Opsional: aktifkan jika ingin menampilkan status mencari pekerjaan
-<img src="https://img.shields.io/badge/Status-Open%20to%20Work-daab7e?style=for-the-badge" alt="Open to Work" />
--->
 
 <br/><br/>
 
 <p align="center">
-  <b>Ahmad Arif Nuhuda</b> is a Computer Engineering graduate and Software Engineer who bridges <b>software and hardware</b>.<br>
-  I build <b>web applications</b> with <b>TypeScript, Next.js, React, Node.js, and PostgreSQL</b>, and I'm also driven by <b>embedded systems</b> and <b>game development</b>.<br>
+  <b>Ahmad Arif Nuhuda</b> is a Software Engineer focused on building web applications and full-stack solutions.<br>
+  Experienced in developing applications using <b>TypeScript, Next.js, React, Node.js, and PostgreSQL</b>, with an interest in scalable systems and cloud technologies.<br>
   Passionate about solving real-world problems through clean code, practical solutions, and continuous learning.
 </p>
 
@@ -27,20 +25,7 @@
   <img src="assets/divider.svg" width="100%" alt="Section Divider" />
 </p>
 
-<!-- ==================== ABOUT ==================== -->
-## 👨‍💻 About Me
-
-- 🎓 B.Eng. in **Computer Engineering**, Universitas Islam Kadiri (GPA **3.76**)
-- 💼 Former **Software Engineer** at PT Kong Akademi Indonesia
-- 🏦 Former **ESS Technician** at Bank Indonesia
-- 🔧 Focus: **Full Stack Web** · **Embedded Development** · **Game Development**
-- 📍 Based in Kediri, East Java, Indonesia
-
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="Section Divider" />
-</p>
-
-<!-- ==================== TECH STACK ==================== -->
+<!-- ==================== FAVORITE TOOLS & TECHNOLOGIES ==================== -->
 ## 💻 Favorite Tools & Technologies
 
 <div align="center">
@@ -105,19 +90,19 @@
     </td>
     <td align="center" width="105">
       <a href="https://www.mysql.com/">
-        <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" />
       </a>
       <br/><b>MySQL</b>
     </td>
     <td align="center" width="105">
       <a href="https://www.prisma.io/">
-        <img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="Prisma" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" width="48" height="48" alt="Prisma" />
       </a>
       <br/><b>Prisma</b>
     </td>
     <td align="center" width="105">
       <a href="https://aws.amazon.com/">
-        <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="48" alt="AWS" />
       </a>
       <br/><b>AWS</b>
     </td>
@@ -196,44 +181,9 @@
       <br/><b>CSS3</b>
     </td>
   </tr>
-  <!-- Embedded & Game: hapus yang tidak Anda gunakan -->
-  <tr>
-    <td align="center" width="105">
-      <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" />
-      <br/><b>C</b>
-    </td>
-    <td align="center" width="105">
-      <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" />
-      <br/><b>C++</b>
-    </td>
-    <td align="center" width="105">
-      <img src="https://skillicons.dev/icons?i=arduino" width="48" height="48" alt="Arduino" />
-      <br/><b>Arduino</b>
-    </td>
-    <td align="center" width="105">
-      <img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#" />
-      <br/><b>C#</b>
-    </td>
-    <td align="center" width="105">
-      <img src="https://skillicons.dev/icons?i=unity" width="48" height="48" alt="Unity" />
-      <br/><b>Unity</b>
-    </td>
-  </tr>
 </table>
 
 </div>
-
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="Section Divider" />
-</p>
-
-<!-- ==================== EXPERIENCE ==================== -->
-## 🧭 Experience
-
-| Role | Company |
-|---|---|
-| **Software Engineer** | PT Kong Akademi Indonesia |
-| **ESS Technician** | Bank Indonesia |
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="Section Divider" />
@@ -249,7 +199,7 @@
 - **Role**: Software Engineer.
 - **Tech Stack**: Next.js, PostgreSQL, Prisma, AWS Lambda, AWS Cognito, AWS Amplify, Midtrans, Redis.
 - **Focus**: Application development, authentication, database integration, payment integration, and backend services.
-- **Portfolio**: [View Portfolio](https://ahmadarifnhd-portfolio.vercel.app/).
+- **Portfolio**: [View Portfolio](https://portfolio-ahmadarifnhd.vercel.app/).
 
 ### 🌱 [StuntDec · Stunting Screening Expert System](https://stuntdec.vercel.app/)
 
@@ -276,33 +226,33 @@
 - **Live Platform**: [spk-laptopku.vercel.app](https://spk-laptopku.vercel.app).
 - **Focus**: Decision Support Systems and multi-criteria evaluation.
 
-<!-- Tambahkan proyek Embedded / Game Anda di sini agar sesuai bio profil, contoh:
-
-### 🎮 [Nama Game](link-repo) · Game Development
-*Deskripsi singkat.*
-- **Tech Stack**: Unity, C#
-- **Focus**: Gameplay, ...
-
-### 🔌 [Nama Proyek Embedded](link-repo) · Embedded System
-*Deskripsi singkat.*
-- **Tech Stack**: ESP32 / Arduino, C++
-- **Focus**: Sensor, IoT, ...
--->
-
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="Section Divider" />
 </p>
 
-<!-- ==================== ENGINEERING FOCUS ==================== -->
-## ⚙️ Engineering Focus
+<!-- ==================== OPEN SOURCE & DEVELOPMENT ==================== -->
+## 🌐 Open Source & Development
 
-| Area | What I Do |
-|:---:|---|
-| 🌐 **Full Stack Web** | Modern web apps with Next.js, React, Node.js, and PostgreSQL. |
-| 🔌 **Embedded Development** | Hardware-software integration, microcontrollers, and IoT. |
-| 🎮 **Game Development** | Interactive experiences and gameplay programming. |
-| ☁️ **Cloud & Backend** | REST APIs, database design, AWS services, and deployment. |
-| 🤖 **AI & Automation** | AI-powered applications and practical automation workflows. |
+I enjoy building practical software, exploring new technologies, and developing solutions that address real-world problems.
+
+### 🧩 Web & Full Stack Development
+
+- **[Tuku-Mobil](https://github.com/ahmadarifnhd/Tuku-Mobil)**: Used-car marketplace application.
+- **[Portfolio](https://portfolio-ahmadarifnhd.vercel.app/)**: Personal portfolio and selected development projects.
+
+### 🌱 Decision Support & Expert Systems
+
+- **[StuntDec](https://github.com/willystawn/sistem-pakar-stunting)**: Forward-chaining expert system for preliminary stunting screening.
+- **[SPK Laptopku](https://spk-laptopku.vercel.app/)**: Laptop selection decision-support application.
+
+### ⚙️ Engineering Interests
+
+- Full-stack web application development.
+- Backend engineering and API development.
+- Database design and optimization.
+- Cloud services and application deployment.
+- Artificial Intelligence and AI-powered applications.
+- Software architecture and developer tools.
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="Section Divider" />
@@ -321,7 +271,7 @@
   <img src="assets/divider.svg" width="100%" alt="Section Divider" />
 </p>
 
-<!-- ==================== GITHUB STATS ==================== -->
+<!-- ==================== ACTIVITY & TELEMETRY ==================== -->
 ## 📊 GitHub Activity & Statistics
 
 <div align="center">
@@ -347,20 +297,32 @@
   <img src="assets/divider.svg" width="100%" alt="Section Divider" />
 </p>
 
-<!-- ==================== COLLABORATION ==================== -->
-## 🤝 Let's Collaborate
+<!-- ==================== SUPPORT & COLLABORATION ==================== -->
+## 🤝 Collaboration
 
-I'm open to collaborating on **web applications**, **embedded / IoT projects**, **game development**, **AI & automation**, and **open-source tools**.
+I'm interested in collaborating on:
 
-<!-- ==================== CONTACT ==================== -->
+| Area | Focus |
+|:---:|---|
+| **Web Development** | Modern web applications and full-stack solutions. |
+| **Backend Engineering** | REST APIs, database architecture, and backend services. |
+| **SaaS Development** | Scalable platforms and software products. |
+| **AI & Automation** | AI-powered applications and practical automation workflows. |
+| **Open Source** | Useful tools, documentation, and community-driven projects. |
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="Section Divider" />
+</p>
+
+<!-- ==================== CONTACT & CONNECT ==================== -->
 ## 📬 Contact & Connect
 
-- 🌐 **Portfolio**: [portfolio-ahmadarifnhd.vercel.app](https://ahmadarifnhd-portfolio.vercel.app/)
+- 🌐 **Portfolio**: [portfolio-ahmadarifnhd.vercel.app](https://portfolio-ahmadarifnhd.vercel.app/)
 - 🐙 **GitHub**: [@ahmadarifnhd](https://github.com/ahmadarifnhd)
+- 💼 **Projects**: [View Selected Projects](https://portfolio-ahmadarifnhd.vercel.app/)
 
 <br/>
 
-<!-- ==================== PACMAN ==================== -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadarifnhd/ahmadarifnhd/output/pacman-contribution-graph-dark.svg" />
@@ -371,9 +333,9 @@ I'm open to collaborating on **web applications**, **embedded / IoT projects**, 
 
 <br/>
 
-<!-- ==================== FOOTER ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a59d9a,50:daab7e,100:cfb494&height=120&section=footer" width="100%" alt="Footer" />
+<!-- ==================== ANIMATED WAVING FOOTER ==================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a59d9a,50:daab7e,100:cfb494&height=120&section=footer" width="100%" alt="Ahmad Arif Nuhuda Footer" />
 
 <div align="center">
-  <sub>Software Engineer • Embedded Systems • Game Development • Building Practical Software Solutions</sub>
+  <sub>Software Engineer • Full Stack Developer • Building Practical Software Solutions</sub>
 </div>
