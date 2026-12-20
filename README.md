@@ -317,7 +317,7 @@ I'm interested in collaborating on:
 <!-- ==================== CONTACT & CONNECT ==================== -->
 ## 📬 Contact & Connect
 
-- 🌐 **Portfolio**: [portfolio-ahmadarifnhd.vercel.app](https://pahmadarifnhd-portofolio.vercel.app/)
+- 🌐 **Portfolio**: [portfolio-ahmadarifnhd.vercel.app](https://ahmadarifnhd-portofolio.vercel.app/)
 - 🐙 **GitHub**: [@ahmadarifnhd](https://github.com/ahmadarifnhd)
 - 💼 **Projects**: [View Selected Projects](https://portfolio-ahmadarifnhd.vercel.app/)
 
