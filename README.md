@@ -2,21 +2,23 @@
 <div align="center">
 
 <!-- ==================== ANIMATED WAVING HEADER ==================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a59d9a,50:daab7e,100:cfb494&height=220&section=header&text=Ahmad%20Arif%20Nuhuda&fontSize=42&fontAlignY=35&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20Web%20Applications&descSize=17&descAlignY=62&fontColor=ffffff" width="100%" alt="Ahmad Arif Nuhuda Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a59d9a,50:daab7e,100:cfb494&height=220&section=header&text=Ahmad%20Arif%20Nuhuda&fontSize=42&fontAlignY=35&animation=fadeIn&desc=Software%20Engineer%20%E2%80%A2%20Embedded%20Development%20%E2%80%A2%20Game%20Development&descSize=17&descAlignY=62&fontColor=ffffff" width="100%" alt="Ahmad Arif Nuhuda Header" />
 
 <br/>
 
 <!-- ==================== QUICK BADGES ==================== -->
 <a href="https://ahmadarifnhd-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/ahmadarifnhd"><img src="https://img.shields.io/badge/GitHub-ahmadarifnhd-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.instagram.com/ahmadarifnhd_"><img src="https://img.shields.io/badge/Instagram-ahmadarifnhd__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://www.google.com/maps/place/Kediri,+East+Java,+Indonesia"><img src="https://img.shields.io/badge/Location-Kediri%2C%20Indonesia-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" /></a>
 
 <br/><br/>
 
 <p align="center">
-  <b>Ahmad Arif Nuhuda</b> is a Software Engineer focused on building web applications and full-stack solutions.<br>
-  Experienced in developing applications using <b>TypeScript, Next.js, React, Node.js, and PostgreSQL</b>, with an interest in scalable systems and cloud technologies.<br>
-  Passionate about solving real-world problems through clean code, practical solutions, and continuous learning.
+  <b>Ahmad Arif Nuhuda</b> is a Software Engineer passionate about designing, developing, and building practical software solutions that address real-world problems.<br>
+  Experienced in full-stack development, with a strong focus on <b>TypeScript, JavaScript, Next.js, React, Node.js, PostgreSQL, and modern web technologies</b>, building scalable web applications, backend services, and SaaS platforms.<br>
+  Also experienced in <b>Android development with Kotlin</b>, database design, API integration, and cloud-based technologies, with an interest in system architecture, automation, and Artificial Intelligence.<br>
+  Focused on writing clean, maintainable code, developing efficient systems, exploring emerging technologies, and continuously improving software engineering skills.<br>
+  Driven by curiosity, problem-solving, and the ambition to transform ideas into reliable, impactful, and meaningful digital products.
 </p>
 
 </div>
@@ -317,7 +319,7 @@ I'm interested in collaborating on:
 <!-- ==================== CONTACT & CONNECT ==================== -->
 ## 📬 Contact & Connect
 
-- 🌐 **Portfolio**: [portfolio-ahmadarifnhd.vercel.app](https://portfolio-ahmadarifnhd.vercel.app/)
+- 🌐 **Portfolio**: [portfolio-ahmadarifnhd.vercel.app](https://pahmadarifnhd-portofolio.vercel.app/)
 - 🐙 **GitHub**: [@ahmadarifnhd](https://github.com/ahmadarifnhd)
 - 💼 **Projects**: [View Selected Projects](https://portfolio-ahmadarifnhd.vercel.app/)
 
