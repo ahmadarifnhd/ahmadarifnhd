@@ -1,0 +1,58 @@
+name: Update profile data
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh latest Wiretap release block
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PYEOF'
+          import json, os, re, urllib.request, urllib.error
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "User-Agent": "profile-updater"
+          }
+          token = os.environ.get("GITHUB_TOKEN")
+          if token:
+              headers["Authorization"] = f"Bearer {token}"
+          req = urllib.request.Request(
+              "https://api.github.com/repos/aixisstudio/Wiretap/releases/latest",
+              headers=headers)
+          try:
+              rel = json.load(urllib.request.urlopen(req, timeout=15))
+              tag, url, date = rel["tag_name"], rel["html_url"], rel["published_at"][:10]
+              block = ("<!-- LATEST-RELEASE:START -->\n"
+                       f"> **Latest release:** [Wiretap {tag}]({url}) · published {date}. "
+                       "Presence-correlated exfiltration detection, tamper-evident forensics, local-first.\n"
+                       "<!-- LATEST-RELEASE:END -->")
+              content = open("README.md").read()
+              new = re.sub(r"<!-- LATEST-RELEASE:START -->.*?<!-- LATEST-RELEASE:END -->",
+                           lambda m: block, content, flags=re.S)
+              open("README.md", "w").write(new)
+              print("updated to", tag)
+          except Exception as exc:
+              print(f"warning: could not refresh release block ({exc}), keeping existing content")
+          PYEOF
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || git commit -m "chore: refresh latest release block [skip ci]"
+          for i in 1 2 3; do
+
+            git pull --rebase origin main && git push && break
+
+            sleep 5
+
+          done
